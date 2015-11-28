@@ -10,7 +10,7 @@ To get started, simply apply the [TweakableField] attribute to fields you wish t
 [Range(0, 100)] // This stuff is supported!
 public int aField;
 
-[TweakableField(true)] // This field will be shared between instances (but not prefabs!)
+[TweakableField(true)] // This field will be shared between instances (not prefabs!)
 [SerializeField] // All unity attributes work with the window! Much flexible!
 private int sharedField; // Note that this isn't static!
 #+END_EXAMPLE
